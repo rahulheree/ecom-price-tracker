@@ -5,3 +5,4 @@ asyncpg
 playwright
 email-validator
 fastapi-mail
+requests
